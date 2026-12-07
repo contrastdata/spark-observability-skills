@@ -2,7 +2,7 @@
 
 Open-source agent skills from [Contrast](https://contrastdb.com) for diagnosing and optimizing [Apache Spark](https://spark.apache.org) workloads. Each skill is a single `SKILL.md` with an ordered list of the highest-impact causes to check, plus a read-only Spark History Server REST client under `scripts/` that collects the runtime evidence in one bounded snapshot.
 
-<sub>We like building things for the data community, and these skills are part of that. If they're useful to you, star the repo so more people find them. We post what we're working on at <a href="https://contrastdb.com">contrastdb.com</a>, on <a href="https://x.com/contrastdata">X</a> and on <a href="https://www.linkedin.com/company/embrasure/">LinkedIn</a>.</sub>
+<sub>We like building things for the data community, and these skills are part of that. If they're useful to you, star the repo so more people find them. We post what we're working on at <a href="https://contrastdb.com">contrastdb.com</a>, on <a href="https://x.com/contrastdata">X</a> and on <a href="https://www.linkedin.com/company/contrastdata">LinkedIn</a>.</sub>
 
 ## Install
 
